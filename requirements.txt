@@ -1,0 +1,8 @@
+kafka-python
+pyspark
+streamlit
+pandas
+psycopg2-binary
+requests
+boto3
+plotly
